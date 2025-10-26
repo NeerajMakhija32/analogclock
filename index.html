@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Premium Analog Clock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <h1 class="title">Analog Clock</h1>
+      <div class="controls">
+        <button id="themeToggle" class="btn">Dark</button>
+      </div>
+    </header>
+
+    <section class="clock-card">
+      <div class="clock" id="clock">
+        <div class="center-dot"></div>
+
+        <!-- Hands -->
+        <div class="hand hour" id="hour"></div>
+        <div class="hand minute" id="minute"></div>
+        <div class="hand second" id="second"></div>
+
+        <!-- Numbers -->
+        <div class="numbers">
+          <span style="--n:1">1</span>
+          <span style="--n:2">2</span>
+          <span style="--n:3">3</span>
+          <span style="--n:4">4</span>
+          <span style="--n:5">5</span>
+          <span style="--n:6">6</span>
+          <span style="--n:7">7</span>
+          <span style="--n:8">8</span>
+          <span style="--n:9">9</span>
+          <span style="--n:10">10</span>
+          <span style="--n:11">11</span>
+          <span style="--n:12">12</span>
+        </div>
+      </div>
+
+      <div class="meta">
+        <div id="digital" class="digital">--:--:--</div>
+        <div id="date" class="date">Loading date...</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>© 2025 Neeraj Makhija |  Analog Clock</small>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
